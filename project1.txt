@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Weather Web System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div id="loginPage">
+
+<h1>Welcome to Weather Web System</h1>
+
+<h3>Login with Mobile Number</h3>
+
+<input type="text" id="mobile" placeholder="Enter Mobile Number">
+
+<br>
+
+<button onclick="login()">Login</button>
+
+</div>
+
+
+<!-- MAIN PAGE -->
+
+<div id="mainPage">
+
+<h2>Weather Forecast Checker</h2>
+
+<button onclick="toggleMode()">🌙 Toggle Dark Mode</button>
+
+<!-- WEATHER SEARCH -->
+
+<div class="section">
+
+<h3>🌍 Search Weather</h3>
+
+<input type="text" id="city" placeholder="Enter City">
+
+<br>
+
+<label>Select Travel Date</label>
+
+<br>
+
+<input type="date" id="date">
+
+<br>
+
+<button onclick="checkWeather()">Check Weather</button>
+
+<h2 id="temp"></h2>
+
+<div class="weatherIcon" id="icon"></div>
+
+<p id="humidity"></p>
+
+<p id="wind"></p>
+
+</div>
+
+
+<!-- PACKING SUGGESTIONS -->
+
+<div class="section">
+
+<h3>🧳 Packing Suggestions</h3>
+
+<p id="packing"></p>
+
+</div>
+
+
+<!-- SUNRISE SUNSET -->
+
+<div class="section">
+
+<h3>🌅 Sunrise & Sunset</h3>
+
+<p id="sunrise"></p>
+<p id="sunset"></p>
+
+</div>
+
+
+<!-- CURRENT LOCATION -->
+
+<div class="section">
+
+<h3>📍 Current Location Weather</h3>
+
+<button onclick="getLocation()">Get My Location Weather</button>
+
+<p id="locationWeather"></p>
+
+</div>
+
+
+<!-- WEATHER ALERTS -->
+
+<div class="section">
+
+<h3>🔔 Weather Alerts</h3>
+
+<p id="alerts"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
